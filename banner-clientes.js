@@ -24,6 +24,7 @@
     ["enubes", "eNubes"],
     ["el-economista", "El Economista"],
     ["iberdrola", "Iberdrola"],
+    ["1rfef", "Primera Federación (1ª RFEF)"],
     ["prg", "PRG"],
     ["cifras-y-letras", "Cifras y Letras"],
     ["averal", "Averal"],
